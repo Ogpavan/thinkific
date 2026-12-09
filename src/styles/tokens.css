@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  /* Verified against the authenticated Thinkific reference on 2026-11-15. */
+  --font-family-body: Inter, Helvetica, sans-serif;
+  --font-family-heading: Poppins, Inter, Helvetica, sans-serif;
+  --font-size-body: 1rem;
+  --font-size-label: 0.75rem;
+  --font-size-page-title: 2rem;
+  --font-size-heading: 2.5rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --line-height-body: 1.375;
+
+  --color-canvas: #f6f8fb;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f0f2f6;
+  --color-text: #383f4d;
+  --color-text-heading: #12151a;
+  --color-text-muted: #6f7785;
+  --color-text-subtle: #8c929c;
+  --color-table-text: #1b1f27;
+  --color-table-border: #e8eaed;
+  --color-table-row-hover: rgb(33 150 243 / 8%);
+  --color-border: rgb(40 45 55 / 10%);
+  --color-border-strong: #b9bec8;
+  --color-border-control: rgb(40 45 55 / 54%);
+  --color-navigation: #ffffff;
+  --color-navigation-muted: #383f4d;
+  --color-navigation-active: #2a4ecc;
+  --color-accent: #2a4ecc;
+  --color-accent-soft: #f2fbff;
+  --color-button-secondary-text: #000000;
+  --color-button-primary-text: #ffffff;
+  --color-reference-primary: #1336b2;
+  --color-focus: #2a4ecc;
+  --color-required: #d92d20;
+  --color-success: #438d66;
+  --color-status-active-background: #e1f7f2;
+  --color-status-active-text: #056152;
+  --color-avatar-background: #d4e4ff;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-button-sm: 0.25rem;
+  --border-default: 1px solid var(--color-border);
+  --table-row-height: 3rem;
+  --shadow-soft: none;
+  --motion-fast: 160ms ease;
+  --motion-standard: 220ms ease;
+  --sidebar-width: 256px;
+  --sidebar-collapsed-width: 60px;
+  --topbar-height: 52px;
+}
+
+:root[data-theme='ocean'] { --color-canvas:#eef8f7; --color-surface:#ffffff; --color-navigation:#ffffff; --color-navigation-active:#087f83; --color-accent:#d9f2ef; --color-focus:#087f83; --color-reference-primary:#07666a; }
+:root[data-theme='skillspardha'] { --color-canvas:#f7faf9; --color-surface:#ffffff; --color-surface-muted:#edf6f5; --color-text:#30304e; --color-text-heading:#20203e; --color-text-muted:#6d6d84; --color-navigation:#ffffff; --color-navigation-muted:#30304e; --color-navigation-active:#0b9f9a; --color-accent:#0b9f9a; --color-accent-soft:#e8f7f5; --color-focus:#0b9f9a; --color-reference-primary:#20203e; --color-success:#168d84; --color-button-primary-text:#ffffff; --color-border:rgb(32 32 62 / 12%); }
+:root[data-theme='midnight'] { --color-canvas:#151922; --color-surface:#202631; --color-surface-muted:#29313e; --color-text:#e6ebf2; --color-text-heading:#ffffff; --color-text-muted:#aab4c2; --color-navigation:#1b222d; --color-navigation-muted:#d5dce6; --color-navigation-active:#8ab4ff; --color-accent:#293b5e; --color-border:rgb(220 230 245 / 16%); --color-border-strong:#586578; --color-button-secondary-text:#ffffff; --color-focus:#8ab4ff; --color-table-text:#e6ebf2; }
